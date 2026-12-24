@@ -24,7 +24,7 @@ Open http://localhost:4173. `PORT` can select another port. The preview listens 
 - `capture-report.json`: captured pages, unavailable assets, and known limits.
 - `screenshots/`: browser verification images, when available.
 
-To use a replacement logo, put it in `src/assets/`, set the corresponding path in `branding.json` to `/assets/your-logo.png`, and rebuild. The current logo is a temporary Consort Technologies wordmark. Use `textReplacements` for office addresses and other copy, and `urlReplacements` for the hub and social URLs. Review the original client logos, service claims, office addresses, legal text, and case studies when adapting the site to the next business.
+To use a replacement logo, put it in `src/assets/`, set the corresponding path in `branding.json` to `/assets/your-logo.png`, and rebuild. The current logo uses the approved geometric Consort identity with custom title-case lettering. Use `textReplacements` for office addresses and other copy, and `urlReplacements` for the hub and social URLs. Review the original client logos, service claims, office addresses, legal text, and case studies when adapting the site to the next business.
 
 ## Forms and limits
 
@@ -53,3 +53,7 @@ The repository includes a manual **Deploy GitHub Pages** workflow. To publish, s
 ## Isolation checks
 
 The build uses sanitized page sources and local assets. Run node tools/check-isolation.mjs deploy/github-pages to audit published files. Both deployment workflows run this audit before uploading. Import/QA utilities are retained but are not part of the published website; their reference URL is the Consort domain.
+
+## Brand assets
+
+The primary navy/cyan CT logo, white variant, favicon, and tagline lockup are in src/assets. SVGs remain scalable and editable; high-resolution transparent PNG versions are also included. The tagline is configured in branding.json and displayed in the homepage hero and the footer on every page. The brand layout helper applies these positions consistently during the build.

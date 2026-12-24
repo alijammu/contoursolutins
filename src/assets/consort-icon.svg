@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#073763"/><text x="32" y="42" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">CT</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="brand-title brand-desc">
+<title id="brand-title">Consort Technologies</title><desc id="brand-desc">Consort Technologies application and website icon.</desc><rect width="512" height="512" rx="104" fill="#081C46"/><g transform="translate(86 60) scale(1.06)"><path fill="#00B9EA" d="M175 0Q183-1 183 9V82Q183 93 174 98L0 195V119Q0 107 12 100L168 4Q172 1 175 0Z"/>
+<path fill="#FFFFFF" d="M189 5 310 75Q322 82 322 95V177L240 225V148Q240 137 230 131L184 104Q190 99 190 86Z"/>
+<path fill="#00B9EA" d="M322 187V266Q322 277 311 284L249 319Q241 324 233 319L166 280Z"/>
+<path fill="#FFFFFF" d="M0 211 85 162V225Q85 236 96 242L236 324L166 365Q157 371 148 366L11 289Q0 283 0 270Z"/></g></svg>

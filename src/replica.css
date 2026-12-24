@@ -8,3 +8,22 @@ html, body { overflow-x:clip; }
 @media (prefers-reduced-motion:reduce) { html {scroll-behavior:auto!important} }
 
 .home .intro-section { background-image:url('/wp-content/uploads/2020/11/contact-classic.jpg')!important; }
+
+/* Consort identity: scalable lettermark, legible tagline, and footer signature. */
+#logo .logo img { width:230px; height:auto; }
+.consort-tagline { font-family:Arial,Helvetica,sans-serif; font-weight:600; text-transform:uppercase; }
+.consort-tagline--hero { display:flex; align-items:center; justify-content:center; gap:14px; margin:30px 0 0!important; color:#fff!important; font-size:15px!important; line-height:1.6!important; letter-spacing:.2em; }
+.consort-tagline--hero::before { content:""; display:block; width:34px; height:2px; background:#00b9ea; }
+.consort-brand-signoff { background:#081c46; border-bottom:1px solid rgba(255,255,255,.14); }
+.consort-brand-signoff .container { display:flex; align-items:center; justify-content:space-between; gap:24px; padding-top:30px; padding-bottom:30px; }
+.consort-signoff-logo { display:block; flex:0 0 auto; }
+.consort-signoff-logo img { display:block; width:244px; height:auto; }
+.consort-tagline--footer { margin:0!important; color:#fff!important; font-size:17px!important; line-height:1.5!important; letter-spacing:.16em; }
+@media(max-width:767px){
+ #logo .logo img { width:208px; }
+ .consort-tagline--hero { gap:10px; font-size:12px!important; letter-spacing:.12em; }
+ .consort-tagline--hero::before { width:22px; }
+ .consort-brand-signoff .container { flex-direction:column; align-items:center; gap:16px; padding-top:28px; padding-bottom:28px; }
+ .consort-tagline--footer { font-size:13px!important; letter-spacing:.13em; }
+ .consort-signoff-logo img { width:220px; }
+}

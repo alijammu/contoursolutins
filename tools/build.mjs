@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { sourceRoot } from './source-root.mjs';
 import { updateServiceCopy } from './service-copy.mjs';
+import { applyBrandLayout } from './brand-layout.mjs';
 import { contentPolicy,resetOutput } from './site-policy.mjs';
 const sourceDirectory = await sourceRoot();
 const manifest = JSON.parse(await fs.readFile(path.join(sourceDirectory, 'manifest.json'), 'utf8'));
@@ -87,7 +88,8 @@ for (const record of good) {
       for (const [before, after] of Object.entries(branding.urlReplacements)) text = text.split(before).join(after);
       text = text.replace(/\/wp-content\/uploads\/2024\/04\/PNG\.png/g, branding.logo).replace(/\/wp-content\/uploads\/2024\/04\/white\.png/g, branding.lightLogo);
       text = text.replace(/\/wp-content\/uploads\/2024\/04\/cropped-PNG-\d+x\d+\.png/g, branding.favicon);
-      text = text.replace('</head>', '<meta http-equiv="Content-Security-Policy" content="'+contentPolicy+'"><link rel="stylesheet" href="/replica.css">\n</head>');
+      text = applyBrandLayout(text, record.file, branding);
+      text = text.replace('</head>', '<meta http-equiv="Content-Security-Policy" content="'+contentPolicy+'"><link rel="stylesheet" href="/replica.css?v=convergence-v1">\n</head>');
       text = text.replace('</body>', '<script src="/replica.js" defer></script>\n</body>');
       built.push('/' + record.file.replace(/index\.html$/, ''));
     }
