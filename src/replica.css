@@ -35,3 +35,16 @@ html, body { overflow-x:clip; }
 .consort-network-identity .consort-brand-signoff .container { justify-content:center; padding-top:20px; padding-bottom:20px; }
 .consort-network-identity .consort-signoff-logo img { width:320px; height:auto; filter:brightness(0) invert(1); }
 @media(max-width:767px){.consort-network-identity #logo .logo img{width:224px;height:76px}.consort-network-identity .consort-signoff-logo img{width:280px}}
+
+/* Client and regional coverage sections. */
+.consort-clients,.consort-coverage{padding:64px 20px;max-width:1170px;margin:0 auto;text-align:center;clear:both;}
+.consort-clients h2,.consort-coverage h2{font-size:38px;line-height:1.25;color:#1e266d;margin:0 0 18px;}
+.consort-clients>p,.consort-coverage>p{margin:0 0 32px;color:#526176;font-size:17px;line-height:1.6;}
+.consort-client-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none!important;padding:0!important;margin:0!important;}
+.consort-client-grid li{display:flex;align-items:center;justify-content:center;min-height:100px;padding:20px;background:#fff;border:1px solid #e1e8f0;border-radius:8px;font:600 20px/1.35 Arial,Helvetica,sans-serif;color:#062847;margin:0!important;overflow-wrap:anywhere;}
+.consort-region-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;text-align:left;}
+.consort-region-grid article{padding:36px;border-radius:12px;background:#f3f8fc;border-top:4px solid #009ddd;}
+.consort-region-label{display:block;color:#006ba1;font:700 32px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.06em;margin-bottom:16px;}
+.consort-region-grid h3{font-size:22px;line-height:1.4;margin:0 0 12px;color:#062847;}
+.consort-region-grid p{margin:0;color:#526176;line-height:1.7;}
+@media(max-width:767px){.consort-clients,.consort-coverage{padding:40px 20px;}.consort-client-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}.consort-client-grid li{font-size:17px;padding:16px 10px;min-height:88px;}.consort-region-grid{grid-template-columns:1fr;gap:16px;}.consort-region-grid article{padding:26px;}.consort-clients h2,.consort-coverage h2{font-size:30px;}}
