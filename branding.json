@@ -4,12 +4,14 @@
   "siteTitle": "Consort Technologies",
   "email": "",
   "partnerEmail": "",
-  "logo": "/assets/consort-logo.svg",
-  "lightLogo": "/assets/consort-logo-light.svg",
-  "favicon": "/assets/consort-icon.svg",
+  "logo": "/assets/consort-uploaded-logo.png",
+  "lightLogo": "/assets/consort-uploaded-logo.png",
+  "favicon": "/assets/consort-uploaded-icon.png",
   "primaryColor": "",
   "textReplacements": {},
   "urlReplacements": {},
   "tagline": "THINK IT THINK CONSORT",
-  "assetVersion": "convergence-v1"
+  "assetVersion": "network-upload-v1",
+  "logoIncludesTagline": true,
+  "logoStyle": "network-upload"
 }

@@ -27,3 +27,11 @@ html, body { overflow-x:clip; }
  .consort-tagline--footer { font-size:13px!important; letter-spacing:.13em; }
  .consort-signoff-logo img { width:220px; }
 }
+
+/* Supplied network logo: preserve the source image; use a white presentation on dark surfaces. */
+.consort-network-identity #logo .logo img { width:240px; height:76px; max-height:76px; object-fit:contain; object-position:left center; }
+.consort-network-identity #logo .logo .nav-logo { filter:brightness(0) invert(1); }
+.consort-network-identity #logo .logo .fixed-logo { filter:none; }
+.consort-network-identity .consort-brand-signoff .container { justify-content:center; padding-top:20px; padding-bottom:20px; }
+.consort-network-identity .consort-signoff-logo img { width:320px; height:auto; filter:brightness(0) invert(1); }
+@media(max-width:767px){.consort-network-identity #logo .logo img{width:224px;height:76px}.consort-network-identity .consort-signoff-logo img{width:280px}}
