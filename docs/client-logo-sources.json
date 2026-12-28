@@ -1,0 +1,20 @@
+{
+  "description": "Original client logos hosted locally. Trademarks belong to their respective owners. Client list provided by Consort Technologies.",
+  "sources": {
+    "enbd": "https://www.emiratesnbd.com/-/media/enbd/images/logos/horizontal_logo.svg",
+    "omron": "https://images.ctfassets.net/gtaiz9xxk5s3/43DoAr44t8oPvo7br6daXw/2365ae64c57d9c10cfeb44fb02911e56/logo_omron.svg",
+    "pg": "https://images.ctfassets.net/oggad6svuzkv/7znyJc3Y7SecEoKSYKWoaQ/4a24e9015c360799cfb072adcd92cc5e/P_G_Logo_RGB.svg",
+    "hcl": "https://www.hcltech.com/themes/custom/hcltech/images/hcltech-logo.svg",
+    "dhl": "https://www.dhl.com/content/dam/dhl/global/core/images/logos/dhl-logo.svg",
+    "rolls": "https://www.rolls-royce.com/~/media/Images/R/Rolls-Royce/logo/rr-logo-svg.svg",
+    "gap": "https://www.gap.com/Asset_Archive/GPWeb/content/0030/015/725/assets/logo/logo_gap--dark.svg",
+    "estee": "https://www.esteelauder.com/",
+    "puma": "https://about.puma.com/",
+    "nike": "https://www.nike.com/",
+    "tcs": {
+      "asset": "https://cdn.simpleicons.org/tcs",
+      "brandReference": "https://www.tcs.com/who-we-are/tcs-brand/tcs-logo",
+      "note": "TCS wordmark from Simple Icons; official download host was unavailable."
+    }
+  }
+}

@@ -89,7 +89,7 @@ for (const record of good) {
       text = text.replace(/\/wp-content\/uploads\/2024\/04\/PNG\.png/g, branding.logo).replace(/\/wp-content\/uploads\/2024\/04\/white\.png/g, branding.lightLogo);
       text = text.replace(/\/wp-content\/uploads\/2024\/04\/cropped-PNG-\d+x\d+\.png/g, branding.favicon);
       text = applyBrandLayout(text, record.file, branding);
-      text = text.replace('</head>', '<meta http-equiv="Content-Security-Policy" content="'+contentPolicy+'"><link rel="stylesheet" href="/replica.css?v=regional-clients-v1">\n</head>');
+      text = text.replace('</head>', '<meta http-equiv="Content-Security-Policy" content="'+contentPolicy+'"><link rel="stylesheet" href="/replica.css?v=client-logos-map-v1">\n</head>');
       text = text.replace('</body>', '<script src="/replica.js" defer></script>\n</body>');
       built.push('/' + record.file.replace(/index\.html$/, ''));
     }

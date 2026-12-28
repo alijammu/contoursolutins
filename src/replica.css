@@ -48,3 +48,15 @@ html, body { overflow-x:clip; }
 .consort-region-grid h3{font-size:22px;line-height:1.4;margin:0 0 12px;color:#062847;}
 .consort-region-grid p{margin:0;color:#526176;line-height:1.7;}
 @media(max-width:767px){.consort-clients,.consort-coverage{padding:40px 20px;}.consort-client-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}.consort-client-grid li{font-size:17px;padding:16px 10px;min-height:88px;}.consort-region-grid{grid-template-columns:1fr;gap:16px;}.consort-region-grid article{padding:26px;}.consort-clients h2,.consort-coverage h2{font-size:30px;}}
+
+/* Preserve original client artwork and crop the existing coverage map in its viewport. */
+.consort-client-logos li{min-height:140px;padding:24px;}
+.consort-client-logos img{display:block;width:100%;height:82px;max-width:190px;object-fit:contain;}
+.consort-client-logos .consort-client-gap img,.consort-client-logos .consort-client-pg img,.consort-client-logos .consort-client-puma img{max-width:100px;height:82px;}
+.consort-client-logos .consort-client-rolls img{width:54px;height:88px;}
+.consort-client-logos .consort-client-enbd{background:#062847;border-color:#062847;}
+.consort-client-logos .consort-client-nike img{max-width:140px;}
+.consort-coverage-map{margin:0 auto 32px;max-width:850px;}
+.consort-map-crop{position:relative;overflow:hidden;width:100%;aspect-ratio:740/550;background:#fff;}
+.consort-map-crop img{position:absolute;top:0;left:-67.567568%;width:172.972973%!important;max-width:none!important;height:auto;clip-path:polygon(43.75% 0,96.875% 0,96.875% 65.625%,75% 65.625%,75% 85.9375%,39.0625% 85.9375%,39.0625% 10.15625%,43.75% 10.15625%);}
+@media(max-width:767px){.consort-client-logos li{min-height:116px;padding:18px;}.consort-client-logos img{height:62px;}.consort-client-logos .consort-client-gap img,.consort-client-logos .consort-client-pg img,.consort-client-logos .consort-client-puma img{height:66px;max-width:80px;}.consort-client-logos .consort-client-rolls img{height:72px;width:44px;}.consort-client-logos .consort-client-enbd{padding:12px;}.consort-coverage-map{margin-bottom:24px;}}
