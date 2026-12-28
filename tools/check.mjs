@@ -17,6 +17,8 @@ for(const route of routes){
   if(/[A-Z0-9._%+-]+@htechsupports\.com/i.test(html))throw new Error('Old email remains: '+route);
   if(/href=["']mailto:["']/i.test(html))throw new Error('Empty email link: '+route);
  }
+ // Empty social links and the inactive newsletter placeholder are intentionally removed.
+ expected=expected.replace(/<h5\b[^>]*>\s*(?:<span>)?(?:Follow Us|News, Insights &amp; Events)(?:<\/span>)?\s*<\/h5>/gi,'');
  if((html.match(/<h[1-6]\b/g)||[]).length < (expected.match(/<h[1-6]\b/g)||[]).length)throw new Error('Missing page headings: '+route);
  if(!html.includes('/replica.js'))throw new Error('Missing replica handler: '+route);
  if(/\b(?:official|certified)\s+(?:Ekahau\s+)?partner\b|ekahau\.com\/partners|2017_Ekahau_logo|Our certified technicians utilize Ekahau/i.test(html))throw new Error('Ekahau partnership or certification claim remains: '+route);
